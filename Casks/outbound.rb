@@ -1,6 +1,6 @@
 cask "outbound" do
-  version "1.5.8,101"
-  sha256 "d82e1ea2477d84e299b68c023f35d0ee1e3508705a29f61e2ad0c0acbce43b2a"
+  version "2.0,102"
+  sha256 "5c207c2829da5044a094e45c94149f7c8f63bfae9b4707d457f5a96953646fb3"
 
   url "https://outboundfirewall.com/downloads/Outbound-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Outbound"
@@ -60,6 +60,11 @@ cask "outbound" do
     Outbound adds a network filter (a system extension) when you first open it.
     Homebrew cannot remove that filter, and `brew uninstall` does not quit
     Outbound.
+
+    If Outbound's window is open during an upgrade from a version before 2.0,
+    the old window may show the Setup screen. Quit Outbound with Command-Q,
+    choose Discard Choices if asked, and open it again. The previous filter
+    keeps enforcing your rules until then.
 
     To remove Outbound, first open it, go to Settings > General and click
     "Remove Outbound...". macOS asks for Touch ID or your password, and may ask
