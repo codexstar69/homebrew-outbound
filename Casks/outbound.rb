@@ -1,6 +1,6 @@
 cask "outbound" do
-  version "2.0,102"
-  sha256 "5c207c2829da5044a094e45c94149f7c8f63bfae9b4707d457f5a96953646fb3"
+  version "2.0.1,103"
+  sha256 "d25b08b803d2211576e77fbb3d4af213c64d4dabc429aa0c093f6a024d3f6d90"
 
   url "https://outboundfirewall.com/downloads/Outbound-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Outbound"
@@ -82,7 +82,11 @@ cask "outbound" do
     and history to the Trash. Neither turns the filter off.
 
     After `brew upgrade`, quit any open Outbound window, then open Outbound
-    once so that it can update its network filter.
+    once so that it can update its network filter. macOS may ask whether to
+    open Outbound a few seconds after the upgrade, before you open it
+    yourself: choose Open. Until you do, Outbound's menu bar item is gone
+    and `outboundctl` does not answer. The previous filter keeps enforcing
+    your rules meanwhile.
 
     Outbound updates itself, so this cask can be older than your copy. Do not
     use `brew reinstall` or `--force` to put an older version over a newer one.

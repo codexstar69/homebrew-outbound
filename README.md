@@ -26,7 +26,10 @@ brew install --cask --adopt codexstar69/outbound/outbound
 ## Update
 
 Outbound updates itself. `brew upgrade --cask outbound` also works. After a Homebrew upgrade, quit any
-open Outbound window, then open Outbound once so that it can update its network filter.
+open Outbound window, then open Outbound once so that it can update its network filter. macOS may ask
+whether to open Outbound a few seconds after the upgrade, before you open it yourself: choose Open. Until
+you do, Outbound's menu bar item is gone and `outboundctl` does not answer. The previous filter keeps
+enforcing your rules meanwhile.
 
 - Because Outbound updates itself, this tap can be older than your copy. Do not use `brew reinstall`
   or `--force` to put an older version over a newer one.
