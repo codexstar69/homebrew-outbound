@@ -1,6 +1,6 @@
 cask "outbound" do
-  version "2.0.1,103"
-  sha256 "d25b08b803d2211576e77fbb3d4af213c64d4dabc429aa0c093f6a024d3f6d90"
+  version "2.0.2,104"
+  sha256 "3c08d14e121230c0cc6b9cf15357ccd4807880f599eba26ee4717cbe53f9f4aa"
 
   url "https://outboundfirewall.com/downloads/Outbound-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Outbound"
